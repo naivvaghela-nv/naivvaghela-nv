@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="210" viewBox="0 0 630 210" role="img" aria-label="arch-hyprland-setup. A customizable Arch Linux + Hyprland desktop: choose a basic setup or add wallpaper-driven colors, glass effects, a Rofi gallery, live wallpapers and an animated calendar.">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+@keyframes cgcdkpop{0%{opacity:0;transform:scale(.2)}2.7%{opacity:1;transform:scale(1.18)}4.5%{opacity:1;transform:scale(1)}83%{opacity:1;transform:scale(1)}86.5%{opacity:0;transform:scale(.2)}100%{opacity:0;transform:scale(.2)}}
+@keyframes cgcdkfade{0%{opacity:0;transform:translateY(6px)}4.5%{opacity:1;transform:translateY(0)}83%{opacity:1;transform:translateY(0)}86.5%{opacity:0;transform:translateY(6px)}100%{opacity:0;transform:translateY(6px)}}
+.cgcdpop{animation:cgcdkpop 10s ease-out infinite backwards;transform-box:fill-box;transform-origin:center}
+.cgcdfade{animation:cgcdkfade 10s ease-out infinite backwards}
+.cgcdd10{animation-delay:0.2s}
+.cgcdd15{animation-delay:0.3s}
+.cgcdd19{animation-delay:0.38s}
+.cgcdd20{animation-delay:0.4s}
+.cgcdd23{animation-delay:0.46s}
+.cgcdd25{animation-delay:0.5s}
+.cgcdd27{animation-delay:0.54s}
+.cgcdd31{animation-delay:0.62s}
+.cgcdd40{animation-delay:0.8s}
+.cgcdd45{animation-delay:0.9s}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="0.5" y="0.5" width="629" height="209" rx="14" fill="#0A140D" stroke="#1A2E1F" stroke-width="1"/>
+<g class="cgcdpop cgcdd10"><path d="M34 33h14a4 4 0 0 1 4 4v22H38a4 4 0 0 0-4 4z M34 63V37" fill="none" stroke="#26A641" stroke-width="2.4" stroke-linejoin="round"/></g><text x="70" y="54" font-size="26" font-weight="700" fill="#EEF8F0" class="cgcdfade cgcdd15">arch-hyprland-setup</text><text x="70" y="80" font-size="15" fill="#8FB09A" class="cgcdfade cgcdd20">github.com/naivvaghela-nv/arch-hyprland-setu</text><rect x="564" y="26" width="10" height="10" rx="1.8" fill="#0E4429" class="cgcdpop cgcdd15"/><rect x="577" y="26" width="10" height="10" rx="1.8" fill="#006D32" class="cgcdpop cgcdd19"/><rect x="590" y="26" width="10" height="10" rx="1.8" fill="#26A641" class="cgcdpop cgcdd23"/><rect x="564" y="39" width="10" height="10" rx="1.8" fill="#006D32" class="cgcdpop cgcdd19"/><rect x="577" y="39" width="10" height="10" rx="1.8" fill="#26A641" class="cgcdpop cgcdd23"/><rect x="590" y="39" width="10" height="10" rx="1.8" fill="#39D353" class="cgcdpop cgcdd27"/><rect x="564" y="52" width="10" height="10" rx="1.8" fill="#26A641" class="cgcdpop cgcdd23"/><rect x="577" y="52" width="10" height="10" rx="1.8" fill="#39D353" class="cgcdpop cgcdd27"/><rect x="590" y="52" width="10" height="10" rx="1.8" fill="#39D353" class="cgcdpop cgcdd31"/><text x="30" y="122" font-size="18" fill="#EEF8F0" class="cgcdfade cgcdd25">A customizable Arch Linux + Hyprland desktop: choose</text><text x="30" y="148" font-size="18" fill="#EEF8F0" class="cgcdfade cgcdd31">a basic setup or add wallpaper-driven colors,...</text><rect x="30" y="170" width="13" height="13" rx="2.5" fill="#663399" class="cgcdpop cgcdd40"/><text x="51" y="182" font-size="16" fill="#8FB09A" class="cgcdfade cgcdd40">CSS</text><text x="600" y="182" font-size="16" fill="#8FB09A" text-anchor="end" class="cgcdfade cgcdd45">0</text><text x="582.4" y="182" font-size="18" fill="#8FB09A" text-anchor="end" class="cgcdpop cgcdd45">★</text>
+</svg>
